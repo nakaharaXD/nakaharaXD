@@ -11,6 +11,7 @@
         <p align="center">
            　      <a href="https://colormytree.me/2026/01KB9BMXZ0NG504H2B2G3AYE7T">ᴄᴏʟᴏʀᴍʏᴛʀᴇᴇ</a> -
 <a href="https://decomytree.net/t/RLh5AP">ᴅᴇᴄᴏᴍʏᴛʀᴇᴇ</a> ‹𝟹
+            <p align="center">
 <img width="530" height="440" alt="nexttimeyouwontbesolucky!" src="https://github.com/user-attachments/assets/906e080b-0227-4a2e-97cc-14cccf4b49d0" />
         </p>
     <!--
